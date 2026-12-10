@@ -1,0 +1,12 @@
+# Secrets (WiFi credentials) — never commit
+firmware/hub_firmware/secrets.h
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Build output
+build/
+*.bin
+*.elf
